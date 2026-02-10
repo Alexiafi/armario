@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+armarag/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Databases / caches (normalmente regenerables)
+chroma_db/
+*.sqlite3
+*.db
+
+# Streamlit
+.streamlit/
+
